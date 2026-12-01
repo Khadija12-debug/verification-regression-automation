@@ -33,22 +33,15 @@ Verification-Automation/
 │
 └── README.md                # Project documentation
 
-⚙️ How to Run (Quick Start)
+⚙️ How to Run 
 Anyone can test this framework with a single command. Open your terminal in the root directory and run:
-
-bash
 python regression.py
-What happens next:
 
+Then:
 The script will simulate 15 test runs (3 tests x 5 seeds).
-
 It will generate 15 log files in the /logs folder.
-
 It will parse the logs and create an HTML report in the /reports folder.
 
 Open reports/regression_report.html in any web browser to view the dashboard.
-
-🧠 Why this matters for Verification
-As a Software Engineer, this project demonstrates the ability to bridge software infrastructure with hardware verification methodologies. It highlights skills in automation, file I/O, subprocess management, and scalable test architecture—core competencies required for building UVM (Universal Verification Methodology) testbenches and CI/CD regression pipelines in the semiconductor industry.
 
 Author: Khadija Javed | Software Engineer | Aspiring Design Verification Engineer
